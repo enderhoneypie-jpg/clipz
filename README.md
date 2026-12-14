@@ -24,6 +24,8 @@
 | **F10** | Screenshot, copied and ready to paste |
 | **Ctrl+F10** | Freeze the screen and pick an area |
 
+**Game profiles** — Open **Hub → Perfiles por juego** and choose a game executable. Customize clip duration, save shortcut, resolution, FPS, quality and mic volume. Settings marked **General** follow your defaults. Changes to video settings or mic volume restart the replay buffer.
+
 **Editor:** frame-exact trim, vertical 9:16 for TikTok / Reels / Shorts, rotate, compress under 19 MB, and per-app volume you hear live.
 
 **Requirements:** Windows 10 or 11 (64-bit). Uses your graphics card to encode (NVIDIA NVENC, AMD AMF or Intel Quick Sync); falls back to the CPU.
@@ -44,6 +46,8 @@
 | **F9** | Empieza / detiene la grabación de la pantalla |
 | **F10** | Captura de pantalla, copiada y lista para pegar |
 | **Ctrl+F10** | Congela la pantalla y eliges un área |
+
+**Perfiles por juego** — En **Hub → Perfiles por juego**, elige el ejecutable del juego. Personaliza duración, atajo, resolución, FPS, calidad y volumen de voz. Los campos en **General** siguen tus ajustes habituales. Los cambios de vídeo o volumen reinician la repetición.
 
 **Editor:** recorte exacto, vertical 9:16, girar, comprimir a menos de 19 MB y volumen por app que escuchas al instante.
 
